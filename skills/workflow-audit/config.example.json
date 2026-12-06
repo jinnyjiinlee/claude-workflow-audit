@@ -1,0 +1,22 @@
+{
+  "default_days": 30,
+  "first_run_days": 90,
+  "auto_apply_hours": 48,
+  "notify": {
+    "type": "chat",
+    "slack_channel_id": "",
+    "slack_user_id": ""
+  },
+  "sessions": {
+    "enabled": true,
+    "title_rule_client": "고객사 (담당자) · 지금 단계",
+    "title_rule_other": "주제 · 내용",
+    "client_status_file_glob": "",
+    "sections": [],
+    "recurring_title_patterns": [],
+    "idle_days_for_archive": 14
+  },
+  "board_accent_color": "#1F3A5F",
+  "protected_skills": [],
+  "noise_prefixes": []
+}

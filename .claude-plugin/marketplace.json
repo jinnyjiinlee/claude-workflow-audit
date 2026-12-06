@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "dayfocuslab-plugins",
+  "description": "DAYFOCUSLAB이 만든 Claude Code 플러그인 모음",
+  "owner": {
+    "name": "DAYFOCUSLAB"
+  },
+  "plugins": [
+    {
+      "name": "workflow-audit",
+      "description": "Claude Code 사용 패턴 정기 감사 + 결정 보드 + 일괄 반영",
+      "version": "1.0.0",
+      "source": "./",
+      "category": "productivity",
+      "author": {
+        "name": "DAYFOCUSLAB"
+      }
+    }
+  ]
+}
